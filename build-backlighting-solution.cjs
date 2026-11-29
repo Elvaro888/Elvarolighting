@@ -67,7 +67,7 @@ fs.mkdirSync(path.join(root, 'customization'), {recursive:true});
 fs.writeFileSync(path.join(root, 'customization/led-backlighting-solutions.html'), html);
 // Update only the Customization navigation, preserving all other page content.
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)])}
-const menu=`<details class="product-menu customization-menu"><summary>CUSTOMIZATION <span aria-hidden="true">⌄</span></summary><div class="product-options" aria-label="Customization solutions"><a href="/#oem-odm">OEM / ODM Customization</a><a href="${route}">LED Backlighting Solutions</a></div></details>`;
+const menu=`<details class="product-menu customization-menu"><summary>CUSTOMIZATION <span aria-hidden="true">⌄</span></summary><div class="product-options" aria-label="Customization solutions"><a href="/customization/oem-odm">OEM / ODM Customization</a><a href="${route}">LED Backlighting Solutions</a></div></details>`;
 let changed=0;
 for(const file of walk(root).filter(f=>f.endsWith('.html'))){let s=fs.readFileSync(file,'utf8');const next=s.replace(/<a\b[^>]*>CUSTOMIZATION<\/a>/g,menu);if(s!==next){fs.writeFileSync(file,next);changed++}}
 console.log(`Built ${route}; updated Customization navigation on ${changed} pages.`);

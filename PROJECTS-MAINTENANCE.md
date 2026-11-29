@@ -1,6 +1,6 @@
 # Project solutions page
 
-Public route: `/projects`. Static source: `dist/projects.html`. Navigation throughout the existing site now points to this route. The existing home project gallery remains available at `/#projects`.
+Public route: `/customization/oem-odm`. Static source: `dist/customization/oem-odm.html`. Open it through Customization → OEM / ODM Customization. The Projects navigation item is removed. The old `/projects` route temporarily redirects to this page. The existing home project gallery remains available at `/#projects`.
 
 The intro includes `dist/assets/project-smart-home-600.jpg`, an exact 600 × 600 pixel modern smart-home concept image. `project-design-fees.html` is the editable fee-table module, inserted immediately after the design drawings and before the project process. The 2,000 m² villa is an illustrative quotation format; all rates and totals require an actual proposal. This section adds no fixed price or installation-service promise.
 

@@ -5,5 +5,17 @@
   "installCommand": "",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/projects",
+      "destination": "/customization/oem-odm",
+      "permanent": false
+    },
+    {
+      "source": "/projects.html",
+      "destination": "/customization/oem-odm",
+      "permanent": false
+    }
+  ]
 }
