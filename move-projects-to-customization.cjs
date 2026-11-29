@@ -7,7 +7,7 @@ if(fs.existsSync(oldPage))fs.renameSync(oldPage,newPage);
 function walk(d){return fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)])}
 for(const file of walk(root).filter(f=>f.endsWith('.html'))){
  let s=fs.readFileSync(file,'utf8');
- s=s.replace(/<a\b[^>]*href="\/projects(?:\.html)?"[^>]*>\s*(?:PROJECTS|Projects)\s*<\/a>/g,'');
+ s=s.replace(/<a\b[^>]*href="(?:\/projects(?:\.html)?|\/?#projects)"[^>]*>\s*(?:PROJECTS|Projects)\s*<\/a>/g,'');
  s=s.replace(/href="\/projects(?:\.html)?(?=["?#])/g,`href="${route}`);
  s=s.replace(/href="\/#oem-odm"(?=>OEM \/ ODM Customization<)/g,`href="${route}"`);
  s=s.replace(/href="\/#oem-odm"(?=>Customization<)/g,`href="${route}"`);
