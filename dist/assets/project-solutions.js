@@ -45,3 +45,4 @@ const media=matchMedia('(max-width:800px)');
 function drawingOrientation(){const list=$('.ps-drawing-tabs');list.setAttribute('aria-orientation',media.matches?'horizontal':'vertical')}
 drawingOrientation();media.addEventListener('change',drawingOrientation);
 })();
+

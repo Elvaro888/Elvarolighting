@@ -1,0 +1,85 @@
+/* ELVARO preview: shared editorial design system. Content and original behavior retained. */
+:root{--el-ink:#202620;--el-paper:#f5f4f0;--el-soft:#e8ebe5;--el-muted:#687166;--el-line:#ccd1c7;--el-accent:#63715c;--gold:#63715c;--accent:#63715c;--bg:#f5f4f0;--text:#202620}
+body.elvaro-refresh{background:var(--el-paper)!important;color:var(--el-ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+.elvaro-refresh:not(.product-original-type) h1,.elvaro-refresh:not(.product-original-type) h2,.elvaro-refresh:not(.product-original-type) h3{font-weight:400;line-height:1.15;letter-spacing:-.035em}
+.elvaro-refresh:not(.product-original-type) h1{font-size:clamp(34px,4.5vw,68px)}
+.elvaro-refresh:not(.product-original-type) h2{font-size:clamp(27px,3.2vw,46px)}
+.elvaro-refresh:not(.product-original-type) h3{font-size:clamp(19px,1.8vw,25px)}
+.elvaro-refresh:not(.product-original-type) p{line-height:1.8}
+.elvaro-refresh a,.elvaro-refresh button{transition:background-color .2s,color .2s,border-color .2s}
+.elvaro-refresh :is(a,button,summary,input,select,textarea):focus-visible{outline:2px solid #839176;outline-offset:4px}
+.elvaro-refresh:not(.product-original-type) :is(.eyebrow,.ps-kicker,.au-section-kicker,.au-eyebrow){color:var(--el-accent);font-size:11px;letter-spacing:2px;text-transform:uppercase}
+/* The original navigation, with its complete product and support menus. */
+body.elvaro-refresh>header{position:relative;z-index:50;background:#171d18!important;color:#fff;padding:23px 4.5%;display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid #ffffff22}
+.elvaro-refresh header .logo{display:block;flex-shrink:0;line-height:1}
+.elvaro-refresh header .brand-image{display:block;width:155px;height:auto;object-fit:contain}
+.elvaro-refresh header nav{display:flex;align-items:center;gap:23px;font-size:11px;font-weight:400;letter-spacing:.7px;position:static;width:auto;padding:0;background:transparent}
+.elvaro-refresh header nav>a,.elvaro-refresh header summary{white-space:nowrap;color:#fff;cursor:pointer;list-style:none}
+.elvaro-refresh header summary::-webkit-details-marker{display:none}
+.elvaro-refresh header nav a:hover,.elvaro-refresh header summary:hover{color:#c6cfbd}
+.elvaro-refresh header .gold{padding:12px 17px;background:transparent!important;border:1px solid #ffffff70;color:#fff;font-size:10px;letter-spacing:1px}
+.elvaro-refresh header .menu{display:none;background:transparent;border:1px solid #ffffff55;color:white;padding:8px 13px;font-size:22px;cursor:pointer}
+.elvaro-refresh header .product-menu{position:relative;border:0;padding:0;margin:0}
+.elvaro-refresh header .product-options{position:absolute;top:calc(100% + 20px);left:0;min-width:255px;background:#f5f4f0!important;color:#202620;border:1px solid #d3d8cf;box-shadow:0 22px 50px #0003;padding:16px;z-index:100;border-radius:0}
+.elvaro-refresh header .product-options a{display:flex;justify-content:space-between;gap:20px;padding:10px 12px;color:#30382f;font-size:12px;font-weight:400;letter-spacing:0;line-height:1.5}
+.elvaro-refresh header .product-options a:hover{background:#e5e9e1;color:#172017}
+.elvaro-refresh header .product-mega{display:grid;grid-template-columns:1fr 1fr;min-width:565px;gap:16px}
+.elvaro-refresh header details:not([open])>.product-options{display:none}
+.elvaro-refresh header .family-heading{font-size:11px!important;text-transform:uppercase;letter-spacing:1.2px!important;border-bottom:1px solid var(--el-line);margin-bottom:8px}
+/* Buttons, cards, reading surfaces and forms. */
+.elvaro-refresh :is(.gold,.ps-button,.au-button,.bl-button,.submit-inquiry,.quote-form button[type=submit],.product-inquiry button[type=submit]){background:#384733!important;color:#fff!important;border:1px solid #384733;border-radius:0;box-shadow:none;letter-spacing:1px;font-weight:400}
+.elvaro-refresh :is(.ps-button,.au-button,.bl-button):hover{background:#53624c!important}
+.elvaro-refresh :is(.bl-button-light,.ps-hero .ps-button){background:#f5f4f0!important;color:#202620!important;border-color:#f5f4f0}
+.elvaro-refresh :is(.ps-link-light,.bl-hero h1,.bl-hero p,.ps-hero h1,.ps-hero p,.au-hero-copy h1,.au-hero-copy p){color:#fff}
+.elvaro-refresh :is(.ps-hero .ps-kicker,.au-hero .au-eyebrow){color:#e4e9dc}
+.elvaro-refresh :is(.directory-banner,.contact-heading,.support-heading){background:#e8ebe5!important;color:#202620;border-color:#ccd1c7;padding-top:65px;padding-bottom:60px}
+.elvaro-refresh :is(.directory-heading h1,.contact-heading h1,.support-heading h1){color:#202620}
+.elvaro-refresh :is(.directory-card,.recommendation-grid>a,.catalog-card,.contact-card,.quote-form,.detail-panel,.product-inquiry,.au-case-grid article){background:#fbfbf8;border-color:#d6dbd0!important;border-radius:0!important;box-shadow:none!important}
+.elvaro-refresh :is(.directory-card,.catalog-card){overflow:hidden}
+.elvaro-refresh :is(.directory-card:hover,.catalog-card:hover){border-color:#7c8a70!important;box-shadow:0 12px 30px #2631200b!important}
+.elvaro-refresh:not(.product-original-type) :is(.directory-meta h2,.directory-meta h3){font-size:20px;letter-spacing:-.02em}
+.elvaro-refresh :is(.directory-tabs,.ps-subnav,.detail-tabs,.faq-topics){border-color:#ccd1c7;background:#e8ebe5;color:#293328}
+.elvaro-refresh :is(.directory-tabs a.active,.directory-tabs a[aria-current],.ps-subnav a.active,.detail-tabs a.active,.faq-topics a.active){background:#384733!important;color:#fff!important;border-color:#384733!important}
+.elvaro-refresh :is(.directory-filters,.directory-help,.ps-scope,.bl-process,.au-surface,.contact-about,.detail-about){background:#e8ebe5!important;color:#202620}
+.elvaro-refresh :is(.directory-help h2,.directory-help p,.detail-about h2,.detail-about p){color:#303c2e}
+.elvaro-refresh :is(.directory-card-actions a,.jdl-spec-link,.ps-text-link,.au-text-link){color:#465d3d;border-color:#829078}
+.elvaro-refresh :is(.directory-photo,.jdl-gallery,.detail-gallery){background:#f0f1eb}
+.elvaro-refresh :is(.directory-photo img,.jdl-gallery img,.detail-gallery img){object-fit:contain}
+.elvaro-refresh :is(.detail-wrap,.directory-layout,.journal){max-width:1320px}
+.elvaro-refresh :is(.jdl-overview,.detail-overview){gap:6%;padding-top:45px;padding-bottom:50px}
+.elvaro-refresh :is(.detail-panel,.product-inquiry){padding:clamp(22px,4vw,52px);margin-top:30px}
+.elvaro-refresh :is(th,td,.faq-row,.detail-tabs,.directory-toolbar){border-color:#ccd1c7!important}
+.elvaro-refresh th{background:#e8ebe5!important;color:#283225}
+.elvaro-refresh :is(input:not([type=checkbox]):not([type=radio]),textarea,select){border:1px solid #bdc6b5;border-radius:0;background:#fff;color:#253020;padding:13px}
+.elvaro-refresh :is(.ps-section,.au-section){padding-top:85px;padding-bottom:85px}
+.elvaro-refresh :is(.bl-content>section){padding-top:75px;padding-bottom:75px}
+.elvaro-refresh :is(.ps-process,.ps-brief,.bl-why,.bl-cta,.au-values,.au-contact){background:#202820!important;color:#f5f4f0}
+.elvaro-refresh :is(.ps-process h2,.ps-brief h2,.bl-why h2,.bl-cta h2,.au-values h2,.au-contact h2){color:#f5f4f0}
+.elvaro-refresh :is(.ps-process p,.ps-brief p,.bl-why p,.bl-cta p,.au-values p,.au-contact p){color:#c0c8ba}
+.elvaro-refresh .journal{padding-top:65px;padding-bottom:85px}
+.elvaro-refresh .journal article{max-width:1000px;margin-inline:auto}
+.elvaro-refresh .journal article p,.elvaro-refresh .journal article li{font-size:16px;line-height:1.9}
+.elvaro-refresh .journal article h2{font-size:30px;margin-top:44px}
+.elvaro-refresh .journal article .cover{border-radius:0;margin-block:35px}
+.elvaro-refresh :is(footer,.foot,.bl-footer){background:#101610!important;color:#b8c1b2;border-color:#34402f;padding-top:55px;padding-bottom:40px}
+.elvaro-refresh :is(footer h3,.foot h3,footer h4,.foot h4){color:#f0f3eb;font-weight:400;letter-spacing:1px}
+.elvaro-refresh :is(footer a,.foot a){color:#c4ccbd}
+.elvaro-refresh .detail{background:#f5f4f0}
+.elvaro-refresh .hero h1 em{color:#d2dbc7}
+body.elvaro-refresh.home-preview>header{position:absolute;inset:0 0 auto;background:#10161030!important;border-bottom:1px solid #ffffff28}
+@media(min-width:1001px){.elvaro-refresh header .support-menu .product-options{left:auto;right:0}}
+@media(max-width:1000px){body.elvaro-refresh>header{padding:19px 5%;gap:15px}.elvaro-refresh header .menu{display:block}.elvaro-refresh header nav{display:none;position:absolute;top:100%;left:0;width:100%;background:#171d18;padding:25px 5%;max-height:78vh;overflow-y:auto;align-items:stretch;gap:0}.elvaro-refresh header nav.open{display:flex;flex-direction:column}.elvaro-refresh header nav>a,.elvaro-refresh header summary{padding:13px 0}.elvaro-refresh header .gold{align-self:start;margin-top:15px}.elvaro-refresh header .product-options{position:static;width:100%;min-width:0;box-shadow:none;margin:6px 0 12px}.elvaro-refresh header .product-mega{min-width:0}.elvaro-refresh header .product-family{min-width:0}}
+@media(max-width:640px){.elvaro-refresh:not(.product-original-type) h1{font-size:36px}.elvaro-refresh:not(.product-original-type) h2{font-size:29px}.elvaro-refresh header .product-mega{grid-template-columns:1fr}.elvaro-refresh header .brand-image{width:140px}.elvaro-refresh :is(.ps-section,.au-section,.bl-content>section){padding-top:55px;padding-bottom:55px}.elvaro-refresh :is(.directory-banner,.contact-heading,.support-heading){padding-top:40px;padding-bottom:38px}.elvaro-refresh .journal{padding-top:35px}.elvaro-refresh .journal article h2{font-size:26px}.elvaro-refresh .jdl-overview{gap:30px}}
+@media(prefers-reduced-motion:reduce){.elvaro-refresh *{scroll-behavior:auto!important;transition:none!important}}
+
+body.elvaro-refresh{--ivory:#f5f4f0;--paper:#fbfbf8;--copper:#4c6042;--copper-hover:#384733;--ink:#202620;--muted:#687166;--line:#ccd1c7;--dark:#202820}
+.elvaro-refresh .au-page{--au-white:#f5f4f0;--au-surface:#e8ebe5;--au-ink:#202620;--au-muted:#687166;--au-line:#ccd1c7;--au-accent:#63715c}
+.elvaro-refresh.project-page{--ps-ink:#202620;--ps-muted:#687166;--ps-copper:#4c6042;--ps-gold:#c4ceba;--ps-paper:#f5f4f0;--ps-line:#ccd1c7}
+.elvaro-refresh.backlighting-solution{--bl-gold:#63715c}
+
+/* Product typography follows the original site, including its mobile sizes. */
+body.elvaro-refresh.product-original-type{line-height:normal}
+.elvaro-refresh.product-original-type .catalog-hero{background:none!important;background-image:none!important;color:var(--el-ink);min-height:0;height:auto;aspect-ratio:auto;padding:28px 5%}
+.elvaro-refresh.product-original-type .catalog-hero:before,.elvaro-refresh.product-original-type .catalog-hero:after{display:none}
+.elvaro-refresh .directory-card[data-id="7w-deep-recessed-anti-glare-led-downlight-jdl-fh-55-7"] .directory-photo{background:#fff;overflow:hidden}
+.elvaro-refresh .directory-card[data-id="7w-deep-recessed-anti-glare-led-downlight-jdl-fh-55-7"] .directory-photo img{transform:scale(1.8);transform-origin:50% 50%;object-fit:contain}

@@ -17,3 +17,4 @@ function quote(){document.querySelector('#inquiry textarea').value=selection.len
 document.querySelector('#form').onsubmit=e=>{e.preventDefault();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([Array.from(new FormData(e.target)).map(([k,v])=>k+': '+v).join('\n')],{type:'text/plain'}));a.download='ELVARO-project-inquiry.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 document.querySelector('#year').textContent=new Date().getFullYear();
 fetch('/assets/catalog-data.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{data=d;render()}).catch(()=>grid.innerHTML='<p>Unable to load the catalogue. Please refresh the page.</p>');
+
