@@ -83,3 +83,27 @@ body.elvaro-refresh.product-original-type{line-height:normal}
 .elvaro-refresh.product-original-type .catalog-hero:before,.elvaro-refresh.product-original-type .catalog-hero:after{display:none}
 .elvaro-refresh .directory-card[data-id="7w-deep-recessed-anti-glare-led-downlight-jdl-fh-55-7"] .directory-photo{background:#fff;overflow:hidden}
 .elvaro-refresh .directory-card[data-id="7w-deep-recessed-anti-glare-led-downlight-jdl-fh-55-7"] .directory-photo img{transform:scale(1.8);transform-origin:50% 50%;object-fit:contain}
+
+/* Social icons are shared by the contact card and all footer layouts. */
+.elvaro-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-block: 16px 0;
+}
+.elvaro-social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border-radius: 8px;
+  background: #fff;
+}
+.elvaro-social-links a:hover { background: #e8ebe5; }
+.elvaro-social-links img { width: 32px; height: 32px; object-fit: contain; }
+.elvaro-refresh.home-preview > footer { flex-wrap: wrap; align-items: center; }
+.elvaro-refresh.home-preview > footer .elvaro-social-links { flex-basis: 100%; margin-top: 0; }
