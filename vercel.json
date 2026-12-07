@@ -8,6 +8,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "elvarolighting.com"
+        }
+      ],
+      "destination": "https://www.elvarolighting.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
