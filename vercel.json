@@ -8,14 +8,20 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/projects",
-      "destination": "/customization/oem-odm",
-      "permanent": false
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "elvarolighting.com"
+        }
+      ],
+      "destination": "https://www.elvarolighting.com/:path*",
+      "permanent": true
     },
     {
-      "source": "/projects.html",
+      "source": "/projects",
       "destination": "/customization/oem-odm",
-      "permanent": false
+      "permanent": true
     }
   ]
 }
