@@ -1,0 +1,1 @@
+document.querySelectorAll('.ps-thumbs button').forEach(b=>b.addEventListener('click',()=>{const img=document.querySelector('#ps-main img');img.src=b.dataset.image;img.alt=b.getAttribute('aria-label');const t=b.querySelector('img');img.width=t.width;img.height=t.height;document.querySelectorAll('.ps-thumbs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));

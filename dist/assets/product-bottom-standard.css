@@ -1,0 +1,26 @@
+.product-standard #faq,.product-standard #product-inquiry{border:1px solid #cbd1c4;background:#fafbf7;padding:58px 5.5%;margin:30px 0;color:#263125}
+.product-standard #faq h2,.product-standard #product-inquiry h2{font-size:21px;font-weight:400;margin:0 0 28px}
+.product-standard .faq-row{border-top:1px solid #bcc6b5;margin:0}
+.product-standard .faq-row:last-child{border-bottom:1px solid #bcc6b5}
+.product-standard .faq-row summary{display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer;list-style:none;padding:19px 0;font-size:12px;font-weight:400}
+.product-standard .faq-row summary::-webkit-details-marker{display:none}
+.product-standard .faq-row summary:after{content:'+';color:#7b8c72}
+.product-standard .faq-row[open] summary:after{content:'−'}
+.product-standard .faq-row p{font-size:13px;margin:0 0 20px;line-height:1.7}
+.product-standard #product-inquiry .product-inquiry{max-width:780px;margin:70px auto 55px;padding:0;background:transparent;border:0}
+.product-standard .inquiry-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.product-standard .inquiry-fields label{display:block;font-size:11px;color:#52604a;line-height:1.5}
+.product-standard .inquiry-fields input,.product-standard .inquiry-fields textarea{display:block;width:100%;box-sizing:border-box;background:#fff;border:1px solid #a5b39c;border-radius:0;padding:15px;color:#253020;font-family:inherit;font-size:12px;margin-top:6px;outline-offset:2px}
+.product-standard .inquiry-fields textarea{min-height:135px;resize:vertical}
+.product-standard .inquiry-fields .wide{grid-column:1/-1}
+.product-standard .product-inquiry button[type=submit]{display:block;width:100%;background:#394a32;color:#fff;border:0;padding:17px;margin-top:24px;font-size:11px;cursor:pointer}
+.product-standard .product-inquiry .mail-status{font-size:12px;line-height:1.6;margin-top:12px}
+.product-standard .recommendations{padding:25px 0 50px;margin:0}
+.product-standard .recommendations h2{text-align:center;font-size:24px;font-weight:400;margin:0 0 24px}
+.product-standard .recommendation-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.product-standard .recommendation-grid article{min-width:0;background:transparent;border:0;padding:0}
+.product-standard .recommendation-grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid #bcc6b5;box-sizing:border-box}
+.product-standard .recommendation-grid h3{text-align:center;font-size:11px;font-weight:400;line-height:1.65;margin:12px 4px 0}
+@media(max-width:650px){.product-standard #faq,.product-standard #product-inquiry{padding:30px 22px}.product-standard #product-inquiry .product-inquiry{margin:30px auto 15px}.product-standard .inquiry-fields{grid-template-columns:1fr;gap:16px}.product-standard .recommendation-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}.product-standard .recommendations h2{font-size:21px}}
+
+.product-standard #faq,.product-standard #product-inquiry{scroll-margin-top:100px}.product-standard .inquiry-trap{position:absolute!important;left:-10000px!important}.product-standard .recommendation-grid img{max-width:100%}
